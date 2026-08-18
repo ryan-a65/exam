@@ -1,0 +1,106 @@
+body{
+    background-color: antiquewhite;
+}
+#herotext {
+    flex: 1;
+    animation: fadein 2s ease;
+}
+#card1:hover {
+    transform: translateY(-30px);
+    transition: 2s;
+    background-color: rgb(92, 62, 62);
+}
+#card2:hover {
+    transform: translateY(-30px);
+    transition: 2s;
+    background-color: rgb(92, 62, 62);
+}
+#card3:hover {
+    transform: translateY(-30px);
+    transition: 2s;
+    background-color: rgb(92, 62, 62);
+}
+#card1,#card2,#card3{
+    background-color: bisque;
+}
+
+.banner {
+    margin: 0px 8% 60px 8%;
+    padding: 40px;
+    display: flex;
+    flex-direction: column; 
+    justify-content: space-between;
+    align-items: left;
+    gap: 40px;
+    background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRVBfotTQOEFEFb1ibJlwmTfFDHr7_4ZdXrbB5RvzlDdRH3ZBdQavDZ05AR&s=10');
+    background-size: cover;
+    background-position: center;
+    color: white;
+    border-radius: 15px;
+}
+.assurance {
+    flex: 1;
+}
+
+/* Right side icons grid width */
+.reasons {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap; /* Allows icons to form neat rows/columns */
+    justify-content: center;
+    gap: 15px;
+    align-items: center;
+}
+/* Individual feature boxes */
+.cardmini {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-color: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(5px);
+    padding: 15px;
+    border-radius: 10px;
+    width: 500px;
+    /* width: auto; */
+    text-align: center;
+}
+
+.cardmini i {
+    font-size: 22px;
+    margin-bottom: 8px;
+}
+.fivestars{
+    display: flex;
+}
+#Reservations{
+     background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR9RzSCIU92LlQ1u9lHBi--eSCK3mxB7K-ZlcFahJAcMUcG8S5SPmo2u1g&s=10');
+    background-size: cover;
+    background-position: center;
+    color: white;
+    border-radius: 15px;
+}
+footer{
+    text-align: center;
+    padding: 10px;
+    background-color: #000000;
+    color: white;
+}
+/* gallery */
+@keyframes fadein {
+    0% {
+        opacity: 0;
+        transform: translate(40px, 40px);
+    }
+
+    100% {
+        opacity: 1;
+        transform: translate(0px, 0px);
+    }
+}
+@media (max-width: 650px) {
+    .cardmini{
+        width: auto;
+    }
+}
